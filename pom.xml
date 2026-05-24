@@ -54,6 +54,7 @@
         <!-- Spring Framework and Related Libraries -->
         <spring-boot.version>4.0.6</spring-boot.version>
         <spring-cloud.version>2025.1.1</spring-cloud.version>
+        <spring-ai.version>2.0.0-M6</spring-ai.version>
 
         <!-- Security Libraries -->
         <jjwt.version>0.13.0</jjwt.version>
@@ -93,6 +94,8 @@
         <central-publishing-maven-plugin.version>0.10.0</central-publishing-maven-plugin.version>
         <os-maven-plugin.version>1.7.1</os-maven-plugin.version>
         <maven-plugin-api.version>3.9.16</maven-plugin-api.version>
+        <maven-model-builder.version>3.9.15</maven-model-builder.version>
+        <maven-model.version>3.9.15</maven-model.version>
 
         <!-- Code Coverage Tools -->
         <jacoco-maven-plugin.version>0.8.14</jacoco-maven-plugin.version>
