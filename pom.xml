@@ -133,7 +133,7 @@
         <spring-boot-starter-camunda-sdk.version>8.9.5</spring-boot-starter-camunda-sdk.version>
 
         <!-- DB -->
-        <hibernate-reactive-core.version>4.3.4.Final</hibernate-reactive-core.version>
+        <hibernate-reactive-core.version>4.3.5.Final</hibernate-reactive-core.version>
 
         <!-- Spring Doc -->
         <springdoc-openapi-starter-webflux-ui.version>3.0.3</springdoc-openapi-starter-webflux-ui.version>
