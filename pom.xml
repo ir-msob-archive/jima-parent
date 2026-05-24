@@ -70,7 +70,7 @@
 
         <!-- JSON and Jackson Libraries -->
         <json-patch.version>1.9</json-patch.version>
-        <json.version>20251224</json.version>
+        <json.version>20260522</json.version>
 
         <!-- Apache Commons Libraries -->
         <apache-commons-io.version>2.22.0</apache-commons-io.version>
@@ -110,7 +110,7 @@
         <tika.version>3.3.0</tika.version>
         <bootstrap.version>5.3.8</bootstrap.version>
         <minio.version>9.0.1</minio.version>
-        <s3.version>2.44.8</s3.version>
+        <s3.version>2.44.12</s3.version>
         <modelmapper.version>3.2.6</modelmapper.version>
         <webjars-locator.version>0.52</webjars-locator.version>
         <javaparser-core.version>3.28.1</javaparser-core.version>
@@ -133,7 +133,7 @@
         <spring-boot-starter-camunda-sdk.version>8.9.5</spring-boot-starter-camunda-sdk.version>
 
         <!-- DB -->
-        <hibernate-reactive-core.version>4.3.4.Final</hibernate-reactive-core.version>
+        <hibernate-reactive-core.version>4.3.5.Final</hibernate-reactive-core.version>
 
         <!-- Spring Doc -->
         <springdoc-openapi-starter-webflux-ui.version>3.0.3</springdoc-openapi-starter-webflux-ui.version>
