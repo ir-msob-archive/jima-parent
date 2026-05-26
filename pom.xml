@@ -94,7 +94,7 @@
         <central-publishing-maven-plugin.version>0.10.0</central-publishing-maven-plugin.version>
         <os-maven-plugin.version>1.7.1</os-maven-plugin.version>
         <maven-plugin-api.version>3.9.16</maven-plugin-api.version>
-        <maven-model-builder.version>3.9.15</maven-model-builder.version>
+        <maven-model-builder.version>3.9.16</maven-model-builder.version>
         <maven-model.version>3.9.15</maven-model.version>
 
         <!-- Code Coverage Tools -->
