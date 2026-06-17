@@ -54,7 +54,7 @@
         <!-- Spring Framework and Related Libraries -->
         <spring-boot.version>4.0.6</spring-boot.version>
         <spring-cloud.version>2025.1.1</spring-cloud.version>
-        <spring-ai.version>2.0.0-M6</spring-ai.version>
+        <spring-ai.version>2.0.0</spring-ai.version>
 
         <!-- Security Libraries -->
         <jjwt.version>0.13.0</jjwt.version>
